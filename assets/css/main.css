@@ -418,42 +418,7 @@ img { max-width: 100%; display: block; }
   font-size: 0.875rem;
 }
 
-/* ==========================================================================
-   Audio Player (Guided Experience)
-   ========================================================================== */
-
-.audio-player {
-  position: sticky;
-  bottom: var(--space-2);
-  display: none;
-  align-items: center;
-  gap: var(--space-2);
-  background: var(--color-near-black);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 999px;
-  padding: 10px 18px;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
-  margin: var(--space-3) auto 0;
-  max-width: 520px;
-}
-.audio-player.is-active { display: flex; }
-.audio-player__btn {
-  background: none; border: none; cursor: pointer; color: var(--color-white);
-  display: flex; align-items: center; justify-content: center;
-  width: 32px; height: 32px; border-radius: 50%;
-  transition: background-color var(--transition-fast);
-}
-.audio-player__btn:hover { background: rgba(255, 255, 255, 0.08); }
-.audio-player__progress {
-  flex: 1; appearance: none; height: 4px; border-radius: 2px;
-  background: rgba(255, 255, 255, 0.2); cursor: pointer;
-}
-.audio-player__progress::-webkit-slider-thumb {
-  appearance: none; width: 12px; height: 12px; border-radius: 50%; background: var(--color-blue);
-}
-.audio-player__time { font-size: 0.8125rem; color: var(--color-gray-400); min-width: 44px; text-align: right; font-variant-numeric: tabular-nums; }
-.audio-player__label { font-size: 0.8125rem; font-weight: 600; color: var(--color-white); white-space: nowrap; }
-@media (max-width: 520px) { .audio-player__label { display: none; } }
+@media (max-width: 520px) { }
 
 /* ==========================================================================
    Sections / Utility

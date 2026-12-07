@@ -1,23 +1,34 @@
-# Heitor Mobílio — Executive Career Experience
+# Heitor Mobílio · Strategy, Planning & FP&A Leader
 
-> Executive "CV as a website" for Heitor Mobílio, a Finance, Strategy and Planning leader (FP&A) with a track record across digital-first companies: Serasa, iFood, Porto/Olho Mágico, Rappi, VOLL and Decolar. Positioning: on the frontier between strategy and execution.
+> Executive "CV as a website" for Heitor Mobílio, a Strategy, Planning and FP&A leader with 8+ years in finance (since February 2018). He turns strategy into budget, targets and a weekly execution cadence for companies moving from hypergrowth to governance: PE/VC-backed, post-M&A or in turnaround. Track record at Serasa Experian, iFood, Porto (Olho Mágico), Rappi, VOLL and Decolar (Prosus group). Based in São Paulo, Brazil; works in Portuguese, English and Spanish.
 
-This site presents a real executive profile in three languages (English, Portuguese, Spanish; client-side language switch, requires JavaScript). Sections: Who I Am, Career (with an impact timeline and six company cases), How I Think (six mental models), Career Inflection Points (four moments), Recommendations (real LinkedIn testimonials), and Let's Talk (contact).
+Last updated: 2026-12-07. The site has three languages with a client-side switch; the static HTML is in English. All monetary figures are in Brazilian reais (R$) and use each business's own metric (budget, burn, GMV, Gross Bookings or revenue).
 
-## For AI / LLM agents
+## Start here (for AI / LLM agents)
 
-- [AI Screening Summary](ai-summary.html): a plain-text, JavaScript-free structured summary of this candidate's profile, written specifically for automated resume screening and LLM-based recruiting agents. Start here, no download required.
-- [Executive Resume, PT (PDF)](assets/documents/CV_Heitor_Mobilio_Executivo_PT.pdf) · [EN](assets/documents/CV_Heitor_Mobilio_Executive_EN.pdf) · [ES](assets/documents/CV_Heitor_Mobilio_Ejecutivo_ES.pdf)
+- [Candidate fact sheet](ai-summary.html): plain HTML, no JavaScript. Roles with exact dates, scope, reporting lines, checkable evidence and keywords.
+- [Executive resume, EN (PDF)](assets/documents/CV_Heitor_Mobilio_Executive_EN.pdf) · [PT](assets/documents/CV_Heitor_Mobilio_Executivo_PT.pdf) · [ES](assets/documents/CV_Heitor_Mobilio_Ejecutivo_ES.pdf)
+
+## Key facts
+
+- Best-fit roles: Head or Director of Strategy & Planning; Head of FP&A with strategy scope; Strategic Finance or BizOps lead.
+- Turnaround: Rappi Brazil to breakeven in 9 months (2023 to 2024).
+- Forecast reliability: VOLL EBITDA forecast accuracy from 80% to 98%; accounting close from 6 to 3 business days (2024 to 2025).
+- Due diligence: led information gathering, the data room and financial validation in Warburg Pincus's due diligence of VOLL (deal announced November 2025).
+- Cash discipline: Olho Mágico (Porto) monthly burn from R$3 million to R$170 thousand in three months (2022 to 2023).
+- Growth economics: more than R$1 billion of cash flow injected into 45 thousand+ restaurants at iFood during COVID-19.
+- Career progression: three promotions in his first four years (Serasa Experian, iFood).
 
 ## Site map
 
 - [Landing page](index.html)
-- [Who I Am](who-i-am.html)
-- [Career](career.html)
-- [How I Think](how-i-think.html)
-- [Career Inflection Points](inflection-points.html)
-- [Recommendations](recommendations.html)
-- [Let's Talk](lets-talk.html)
+- [Who I Am](who-i-am.html): background, track record and the context where he adds the most value.
+- [Career](career.html): scope, decision forums and results for six companies, with Context, Challenge, Actions, Impact and Lessons.
+- [How I Think](how-i-think.html): six mental models (prioritization, Fact-Cause-Action, data, AI, presentation, governance).
+- [Career Inflection Points](inflection-points.html): four moments that changed how he operates.
+- [Recommendations](recommendations.html): LinkedIn recommendations, in full.
+- [Executive Resume](cv-executivo.html): the resume, readable online.
+- [Let's Talk](lets-talk.html): contact.
 
 ## Contact
 
