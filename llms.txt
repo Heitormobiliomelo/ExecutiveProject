@@ -1,8 +1,8 @@
 # Heitor Mobílio · Strategy, Planning & FP&A Leader
 
-> Executive "CV as a website" for Heitor Mobílio, a Strategy, Planning and FP&A leader with 8+ years in finance (since February 2018). He turns strategy into budget, targets and a weekly execution cadence for companies moving from hypergrowth to governance: PE/VC-backed, post-M&A or in turnaround. Track record at Serasa Experian, iFood, Porto (Olho Mágico), Rappi, VOLL and Decolar (Prosus group). Based in São Paulo, Brazil; works in Portuguese, English and Spanish.
+> Executive "CV as a website" for Heitor Mobílio, a Strategy, Planning and FP&A leader with 8+ years in finance (since February 2018). He turns strategy into budget, targets and a weekly execution cadence for technology and financial services companies moving from hypergrowth to governance: established, PE/VC-backed, post-M&A or pre-IPO. Track record at Serasa Experian, iFood, Porto (Olho Mágico), Rappi, VOLL and Decolar (Prosus group). Based in São Paulo, Brazil; works in Portuguese, English and Spanish.
 
-Last updated: 2026-12-07. The site has three languages with a client-side switch; the static HTML is in English. All monetary figures are in Brazilian reais (R$) and use each business's own metric (budget, burn, GMV, Gross Bookings or revenue).
+Last updated: 2026-12-18. The site has three languages with a client-side switch; the static HTML is in English. All monetary figures are in Brazilian reais (R$) and use each business's own metric (budget, burn, GMV, Gross Bookings or revenue).
 
 ## Start here (for AI / LLM agents)
 
@@ -11,7 +11,8 @@ Last updated: 2026-12-07. The site has three languages with a client-side switch
 
 ## Key facts
 
-- Best-fit roles: Head or Director of Strategy & Planning; Head of FP&A with strategy scope; Strategic Finance or BizOps lead.
+- Best-fit roles: Strategy & Planning Manager or Senior Manager; Strategic FP&A Manager or Head of FP&A with strategy scope; Strategic Finance or BizOps lead.
+- Best-fit context: established technology and financial services companies, and PE/VC-backed or recently acquired scale-ups.
 - Turnaround: Rappi Brazil to breakeven in 9 months (2023 to 2024).
 - Forecast reliability: VOLL EBITDA forecast accuracy from 80% to 98%; accounting close from 6 to 3 business days (2024 to 2025).
 - Due diligence: led information gathering, the data room and financial validation in Warburg Pincus's due diligence of VOLL (deal announced November 2025).
