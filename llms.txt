@@ -1,6 +1,6 @@
 # Heitor Mobílio · Strategy, Planning & FP&A Leader
 
-> Executive "CV as a website" for Heitor Mobílio, a Strategy, Planning and FP&A leader with 8+ years in finance (since February 2018). He turns strategy into budget, targets and a weekly execution cadence for technology and financial services companies moving from hypergrowth to governance: established, PE/VC-backed, post-M&A or pre-IPO. Track record at Serasa Experian, iFood, Porto (Olho Mágico), Rappi, VOLL and Decolar (Prosus group). Based in São Paulo, Brazil; Portuguese (native), English (fluent), Spanish (advanced).
+> Executive "CV as a website" for Heitor Mobílio, a Strategy, Planning and FP&A leader with 8+ years in finance (since 2018). He turns strategy into budget, targets and a weekly execution cadence for technology and financial services companies moving from hypergrowth to governance: established, PE/VC-backed, post-M&A or pre-IPO. Track record at Serasa Experian, iFood, Porto (Olho Mágico), Rappi, VOLL and Decolar (Prosus group). Based in São Paulo, Brazil; Portuguese (native), English (fluent), Spanish (advanced).
 
 Last updated: 2026-12-30. The site has three languages with a client-side switch; the static HTML is in English. All monetary figures are in Brazilian reais (R$) and use each business's own metric (budget, burn, GMV, Gross Bookings or revenue).
 
